@@ -178,13 +178,21 @@ dialog::backdrop{background:#24111ac2}
 .policy-source-note{margin-top:15px;color:var(--muted)}
 
 .demo-notice{padding:7px 16px;text-align:center;background:#f0e5e2;color:#59192c;font-weight:650;font-size:.875rem}
+
+.site-header .brand{display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:10px;row-gap:2px;align-items:center}
+.site-header .brand-owl{display:block;width:44px;height:auto;grid-column:1;grid-row:1 / span 2}
+.site-header .brand strong,.site-header .brand span{grid-column:2}
+.site-header .brand strong{grid-row:1}
+.site-header .brand span{grid-row:2}
+.site-document-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+@media(max-width:700px){.site-header .brand-owl{width:38px}}
 </style>
 </head>
 <body id="top">
 <p class="demo-notice">Макет для согласования</p>
 <header class="site-header">
 <div class="wrap header-inner">
-<a aria-label="Мир права, главная" class="brand" href="index.html#top"><strong>Мир права</strong><span>Коллегия адвокатов</span></a>
+<a aria-label="Мир права, главная" class="brand" href="index.html#top"><img class="brand-owl" src="owl.webp" alt="" width="165" height="156"><strong>Мир права</strong><span>Коллегия адвокатов</span></a>
 <nav aria-label="Основное меню">
 <a href="index.html#uslugi">Услуги</a><a href="index.html#ceny">Цены</a><a href="about.html">О коллегии</a><a href="index.html#kontakty">Контакты</a>
 </nav>
@@ -250,6 +258,6 @@ dialog::backdrop{background:#24111ac2}
 <p data-policy-text>5.7. Оператор обязан предоставить безвозмездно субъекту персональных данных или его представителю возможность ознакомления с персональными данными, относящимися к этому субъекту персональных данных, по месту своего расположения в рабочее время.</p></section>
   </article>
 </main>
-<footer><div class="wrap footer-inner"><span>Коллегия адвокатов «Мир права»</span><a href="index.html">На главную</a></div></footer>
+<footer><div class="wrap footer-inner"><span>Коллегия адвокатов «Мир права»</span><div class="site-document-links"><a href="consent.html">Согласие на обработку персональных данных</a><a href="index.html">На главную</a></div></div></footer>
 </body>
 </html>

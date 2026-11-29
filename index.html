@@ -201,13 +201,21 @@ dialog::backdrop{background:#24111ac2}
   .hero-copy h1{font-size:clamp(2.6rem,10vw,3.75rem)}
   .hero-portrait img{aspect-ratio:4/3}
 }
+
+.site-header .brand{display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:10px;row-gap:2px;align-items:center}
+.site-header .brand-owl{display:block;width:44px;height:auto;grid-column:1;grid-row:1 / span 2}
+.site-header .brand strong,.site-header .brand span{grid-column:2}
+.site-header .brand strong{grid-row:1}
+.site-header .brand span{grid-row:2}
+.site-document-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+@media(max-width:700px){.site-header .brand-owl{width:38px}}
 </style>
 </head>
 <body id="top">
 <p class="demo-notice">Макет для согласования</p>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="#top" aria-label="Мир права, главная"><strong>Мир права</strong><span>Коллегия адвокатов</span></a>
+    <a class="brand" href="#top" aria-label="Мир права, главная"><img class="brand-owl" src="owl.webp" alt="" width="165" height="156"><strong>Мир права</strong><span>Коллегия адвокатов</span></a>
     <nav aria-label="Основное меню">
       <a href="#uslugi">Услуги</a><a href="#ceny">Цены</a><a href="about.html">О коллегии</a><a href="#kontakty">Контакты</a>
     </nav>
@@ -423,7 +431,7 @@ dialog::backdrop{background:#24111ac2}
   </section>
 </main>
 <footer>
-  <div class="wrap footer-inner"><span>Коллегия адвокатов «Мир права»</span><a href="privacy.html">Политика конфиденциальности</a><span>Прототип сайта</span></div>
+  <div class="wrap footer-inner"><span>Коллегия адвокатов «Мир права»</span><div class="site-document-links"><a href="privacy.html">Политика конфиденциальности</a><a href="consent.html">Согласие на обработку персональных данных</a></div><span>Прототип сайта</span></div>
 </footer>
 <div class="mobile-actions" aria-label="Быстрая связь">
   <button class="btn primary" type="button" data-book="">Записаться</button><a class="btn secondary" href="tel:+79787409602">Позвонить</a>
