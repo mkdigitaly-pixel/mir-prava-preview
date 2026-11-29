@@ -185,6 +185,22 @@ dialog::backdrop{background:#24111ac2}
   .hero-copy .actions{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
   .hero-copy .actions .btn{padding-inline:10px}
 }
+
+.hero{padding:clamp(31px,3.65vw,58px) 0 clamp(32px,4.15vw,68px)}
+.hero-inner{row-gap:14px}
+.hero-copy .eyebrow{margin-bottom:13px}
+.hero-copy h1{font-size:clamp(3rem,5.15vw,5.3rem)}
+.hero-copy .intro{margin-top:16px}
+.hero-copy .actions{margin-top:20px}
+.hero-copy .location{margin-top:13px}
+.hero-portrait{align-self:start}
+.hero-portrait img{aspect-ratio:1.18;object-position:center 17%}
+@media(max-width:700px){
+  .hero{padding:29px 0}
+  .hero-inner{row-gap:16px}
+  .hero-copy h1{font-size:clamp(2.6rem,10vw,3.75rem)}
+  .hero-portrait img{aspect-ratio:4/3}
+}
 </style>
 </head>
 <body id="top">
